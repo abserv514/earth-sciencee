@@ -1,0 +1,62 @@
+body {
+  font-family: Tahoma, Arial;
+  direction: rtl;
+  margin: 0;
+  background-color: #eef5f9;
+}
+
+/* القائمة */
+.menu {
+  background-color: #2c3e50;
+  padding: 10px;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: #1abc9c;
+}
+
+/* المحتوى */
+.main {
+  background-color: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.main h1 {
+  color: #2c3e50;
+  text-align: center;
+}
+
+.main h2 {
+  color: #16a085;
+}
+
+.main img {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+.main {
+  background-color: #f8f8f8;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.main img {
+  margin-bottom: 15px;
+}
